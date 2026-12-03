@@ -1,13 +1,14 @@
 # Changelog
 
-## 0.1.0 — 2026-11-23
+## 0.1.0 — Initial experimental prototype
+- Offline synthetic lesson/session demonstration.
+- Basic auditory WAV marker generation and cue-association metadata.
+- Olfactory cue metadata representation.
+- Initial EEG and sleep metadata abstractions.
+- Safety, ethics, architecture, methodology and scientific-background documentation.
 
-- Initial offline Python package and deterministic WAV marker demonstration.
-- Structured educational content and JSON models.
-- Separate auditory and olfactory cue-association metadata.
-- Simulated sleep event timeline and session models.
-- EEG metadata abstraction with no hardware assumptions.
-- Synthetic session and lesson examples.
-- JSON schema drafts and validation tests.
-- Safety, research, literature, and roadmap documentation.
-- GitHub Actions tests and project governance files.
+## Repository completion pass
+- Corrected the installed `open-tmr` console-script entry point.
+- Fixed the missing `tempfile` import in the demo tests.
+- Corrected README demo commands and repository-layout claims.
+- Added an explicit implementation-status document and CI workflow.

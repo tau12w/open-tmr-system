@@ -15,7 +15,7 @@ Open TMR System is an experimental, offline-first research software prototype fo
 Python 3.10 or newer is the only requirement.
 
 ```bash
-python -m open_tmr.cli demo
+python -m open_tmr demo
 python -m unittest discover -s tests -v
 ```
 
@@ -33,16 +33,15 @@ No API keys, internet access, EEG hardware, smartphones, or paid services are re
 ## Repository layout
 
 ```text
-open_tmr/          Core Python package
-examples/          Synthetic lesson, session, and event data
-schemas/           Versioned JSON schemas
-protocols/         Research and safety documentation
-docs/              Literature and software documentation
-integrations/      Placeholder descriptions for future exports and drivers
-core/              Reserved standalone modules, including Chapter-to-Audio
+open_tmr/          Core Python package and offline demo
+core/              Reserved Chapter-to-Audio interfaces
+research/          Methodology and literature-review references
+docs/              Architecture, project vision, scientific background, safety
 tests/             Automated tests
 .github/workflows/ Continuous integration
 ```
+
+Only directories and modules that exist in this release are listed. Planned features are identified separately in `PROJECT_STATUS.md` and `ROADMAP.md`.
 
 ## Scientific safeguards
 
